@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0f0f0f;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* HERO SECTION */
+
+.hero {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.headline {
+  font-size: 3rem;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+  opacity: 0;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.stats {
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+}
+
+.stat {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.stat h2 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.stat p {
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* VISUAL */
+
+.visual-wrapper {
+  position: absolute;
+  bottom: -50px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.main-visual {
+  width: 350px;
+  border-radius: 20px;
+  transform: translateY(0) scale(1);
+}
+
+/* NEXT SECTION */
+
+.next-section {
+  height: 150vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1a1a;
+}
+
+.next-section h2 {
+  font-size: 3rem;
+  opacity: 0.6;
+}
